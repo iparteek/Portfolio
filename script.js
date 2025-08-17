@@ -56,6 +56,7 @@ langBtn.addEventListener('click', () => {
     localStorage.setItem('language', currentLang);
 });
 
+// Update the language toggle function to include resume button
 function updateLanguage(lang) {
     const elements = document.querySelectorAll('[data-en][data-hi]');
     
@@ -77,35 +78,51 @@ function updateLanguage(lang) {
     }
 }
 
+// Optional: Add resume download tracking
+document.querySelector('.resume-btn')?.addEventListener('click', () => {
+    console.log('Resume downloaded');
+    // You can add analytics tracking here
+});
+
+
 // Project filtering functionality
+// Debug version with console logs
 const filterBtns = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
 
+console.log('Filter buttons found:', filterBtns.length);
+console.log('Project cards found:', projectCards.length);
+
 filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
+        console.log('Button clicked:', btn.getAttribute('data-filter'));
+        
         // Remove active class from all buttons
         filterBtns.forEach(button => button.classList.remove('active'));
         // Add active class to clicked button
         btn.classList.add('active');
         
         const filterValue = btn.getAttribute('data-filter');
+        console.log('Filter value:', filterValue);
         
         projectCards.forEach(card => {
             const cardCategory = card.getAttribute('data-category');
+            console.log('Card category:', cardCategory, 'Filter:', filterValue);
             
             if (filterValue === 'all' || cardCategory === filterValue) {
+                card.style.display = 'block';
                 card.classList.remove('hide');
                 card.classList.add('show');
-            
-            } 
-            
-            else {
+                console.log('Showing card:', cardCategory);
+            } else {
                 card.classList.remove('show');
                 card.classList.add('hide');
+                console.log('Hiding card:', cardCategory);
             }
         });
     });
 });
+
 
 // Smooth scrolling for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {

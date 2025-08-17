@@ -8,36 +8,42 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span data-en="Portfolio" data-hi="पोर्टफोलियो">Portfolio</span>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
-                <li><a href="#about" data-en="About" data-hi="परिचय">About</a></li>
-                <li><a href="#skills" data-en="Skills" data-hi="कौशल">Skills</a></li>
-                <li><a href="#projects" data-en="Projects" data-hi="प्रोजेक्ट">Projects</a></li>
-                <li><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></li>
-            </ul>
-            <div class="nav-controls">
-                <!-- Language Toggle -->
-                <button class="lang-btn" id="langBtn">
-                    <span class="lang-text">हिं</span>
-                </button>
-                <!-- Theme Toggle -->
-                <button class="theme-btn" id="themeBtn">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+   <!-- Updated Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span data-en="Portfolio" data-hi="पोर्टफोलियो">Portfolio</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
+            <li><a href="#about" data-en="About" data-hi="परिचय">About</a></li>
+            <li><a href="#skills" data-en="Skills" data-hi="कौशल">Skills</a></li>
+            <li><a href="#projects" data-en="Projects" data-hi="प्रोजेक्ट">Projects</a></li>
+            <li><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <!-- Resume Download Button -->
+            <a href="public/OC_Resume.pdf" download class="resume-btn" data-en="Resume" data-hi="रिज़्यूमे">
+                <i class="fas fa-download"></i>
+                <span data-en="Resume" data-hi="रिज़्यूमे">Resume</span>
+            </a>
+            <!-- Language Toggle -->
+            <button class="lang-btn" id="langBtn">
+                <span class="lang-text">हिं</span>
+            </button>
+            <!-- Theme Toggle -->
+            <button class="theme-btn" id="themeBtn">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
-    </nav>
+    </div>
+</nav>
+
 
     <!-- Hero Section -->
     <section id="home" class="hero">
@@ -50,10 +56,22 @@
                 <p class="hero-subtitle" data-en="Full Stack Developer & ML Engineer" data-hi="फुल स्टैक डेवलपर और ML इंजीनियर">
                     Full Stack Developer & ML Engineer
                 </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary" data-en="View My Work" data-hi="मेरा काम देखें">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary" data-en="Get In Touch" data-hi="संपर्क करें">Get In Touch</a>
-                </div>
+                <!-- Updated Hero Buttons -->
+<div class="hero-buttons">
+    <a href="#projects" class="btn btn-primary" data-en="View My Work" data-hi="मेरा काम देखें">
+        <i class="fas fa-briefcase"></i>
+        <span>View My Work</span>
+    </a>
+    <a href="public/OC_Resume.pdf" download class="btn btn-resume" data-en="Download Resume" data-hi="रिज़्यूमे डाउनलोड करें">
+        <i class="fas fa-download"></i>
+        <span data-en="Download Resume" data-hi="रिज़्यूमे डाउनलोड करें">Download Resume</span>
+    </a>
+    <a href="#contact" class="btn btn-secondary" data-en="Get In Touch" data-hi="संपर्क करें">
+        <i class="fas fa-envelope"></i>
+        <span>Get In Touch</span>
+    </a>
+</div>
+
             </div>
             <div class="hero-image">
                 <div class="profile-card">
@@ -305,7 +323,7 @@ data-hi="इंटरएक्टिव प्लेटफ़ॉर्म जो
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p data-en="© 2025 Your Name. All rights reserved." data-hi="© 2025 आपका नाम। सभी अधिकार सुरक्षित।">© 2025 Your Name. All rights reserved.</p>
+                <p data-en="© 2025 Prateek. All rights reserved." data-hi="© 2025 आपका नाम। सभी अधिकार सुरक्षित।">© 2025 Your Name. All rights reserved.</p>
                 <div class="social-links">
                     <a href="https://www.linkedin.com/in/prateek10242/"><i class="fab fa-linkedin"></i></a>
                     <a href="https://github.com/iparteek"><i class="fab fa-github"></i></a>
